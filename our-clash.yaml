@@ -54,9 +54,8 @@ rules:
   - DOMAIN-SUFFIX,windowsupdate.com,DIRECT
   - DOMAIN-SUFFIX,office.com,DIRECT
   - DOMAIN-SUFFIX,live.com,DIRECT
-  - DOMAIN-SUFFIX,global.quickconnect.to,DIRECT
-  - DOMAIN,cn.relay.orca.dev,DIRECT
-  - DOMAIN,time.cloudflare.com,DIRECT
+  - DOMAIN-SUFFIX,cn.relay.orca.dev,DIRECT
+  - DOMAIN-SUFFIX,time.cloudflare.com,DIRECT
   - DOMAIN-SUFFIX,qq.com,DIRECT
   - DOMAIN-SUFFIX,163.com,DIRECT
   - DOMAIN-SUFFIX,126.com,DIRECT
@@ -107,15 +106,14 @@ rules:
   - DOMAIN-SUFFIX,googlesyndication.com,REJECT
   - DOMAIN-SUFFIX,doubleclick.net,REJECT
   - DOMAIN-SUFFIX,gstatic.com,REJECT
-  - DOMAIN,connectivitycheck.gstatic.com,REJECT
-  - DOMAIN,optimizationguide-pa.googleapis.com,REJECT
+  - DOMAIN-SUFFIX,optimizationguide-pa.googleapis.com,REJECT
   - DOMAIN-SUFFIX,splunkcloud.com,REJECT
   - DOMAIN-SUFFIX,sentry.io,REJECT
   - DOMAIN-SUFFIX,posthog.com,REJECT
-  - DOMAIN,f-log-extension.grammarly.io,REJECT
-  - DOMAIN,extension.femetrics.grammarly.io,REJECT
-  - DOMAIN,pixel.wp.com,REJECT
-  - DOMAIN,bat.bing.com,REJECT
+  - DOMAIN-SUFFIX,f-log-extension.grammarly.io,REJECT
+  - DOMAIN-SUFFIX,extension.femetrics.grammarly.io,REJECT
+  - DOMAIN-SUFFIX,pixel.wp.com,REJECT
+  - DOMAIN-SUFFIX,bat.bing.com,REJECT
   - DOMAIN-SUFFIX,cursor.sh,默认代理
   - DOMAIN-SUFFIX,qoder.sh,默认代理
   - DOMAIN-SUFFIX,onorca.dev,默认代理
@@ -123,7 +121,7 @@ rules:
   - DOMAIN-SUFFIX,openai.com,默认代理
   - DOMAIN-SUFFIX,anthropic.com,默认代理
   - DOMAIN-SUFFIX,claude.ai,默认代理
-  - DOMAIN-SUFFIX,app.notion.com,默认代理
+  - DOMAIN-SUFFIX,notion.com,默认代理
   - DOMAIN-SUFFIX,workbuddy.ai,默认代理
   - DOMAIN-SUFFIX,grammarly.com,默认代理
   - DOMAIN-SUFFIX,tedcdn.com,默认代理
