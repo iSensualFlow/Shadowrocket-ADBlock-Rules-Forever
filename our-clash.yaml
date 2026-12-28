@@ -5,6 +5,9 @@ dns:
   enable: true
   ipv6: false
   enhanced-mode: fake-ip
+  fake-ip-filter:
+    - +.github.com
+    - +.githubusercontent.com
   default-nameserver:
     - 114.114.114.114#DIRECT
     - 223.5.5.5#DIRECT
