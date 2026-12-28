@@ -66,6 +66,7 @@ rules:
   - DOMAIN-SUFFIX,deepseek.com,DIRECT
   - DOMAIN-SUFFIX,doubao.com,DIRECT
   - DOMAIN-SUFFIX,workbuddy.cn,DIRECT
+  - DOMAIN-SUFFIX,workbuddy.ai,DIRECT
   - DOMAIN-SUFFIX,z.ai,DIRECT
   - DOMAIN-SUFFIX,wechat.com,DIRECT
   - DOMAIN-SUFFIX,weixin.com,DIRECT
@@ -122,7 +123,6 @@ rules:
   - DOMAIN-SUFFIX,anthropic.com,默认代理
   - DOMAIN-SUFFIX,claude.ai,默认代理
   - DOMAIN-SUFFIX,notion.com,默认代理
-  - DOMAIN-SUFFIX,workbuddy.ai,默认代理
   - DOMAIN-SUFFIX,grammarly.com,默认代理
   - DOMAIN-SUFFIX,tedcdn.com,默认代理
   - DOMAIN-SUFFIX,t.me,默认代理
