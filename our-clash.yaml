@@ -58,7 +58,7 @@ rules:
   - DOMAIN-SUFFIX,office.com,DIRECT
   - DOMAIN-SUFFIX,live.com,DIRECT
   - DOMAIN-SUFFIX,cn.relay.orca.dev,DIRECT
-  - DOMAIN-SUFFIX,time.cloudflare.com,DIRECT
+  - DOMAIN-SUFFIX,cloudflare.com,默认代理
   - DOMAIN-SUFFIX,qq.com,DIRECT
   - DOMAIN-SUFFIX,163.com,DIRECT
   - DOMAIN-SUFFIX,126.com,DIRECT
