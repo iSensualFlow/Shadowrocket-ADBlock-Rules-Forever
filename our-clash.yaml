@@ -61,6 +61,8 @@ rules:
   - DOMAIN-SUFFIX,cloudflare.com,默认代理
   - DOMAIN-SUFFIX,hevirox.com,默认代理
   - DOMAIN-SUFFIX,web.dev,默认代理
+  - DOMAIN-SUFFIX,pages.dev,默认代理
+  - DOMAIN-SUFFIX,echtcosplay.de,默认代理
   - DOMAIN-SUFFIX,qq.com,DIRECT
   - DOMAIN-SUFFIX,163.com,DIRECT
   - DOMAIN-SUFFIX,126.com,DIRECT
