@@ -63,6 +63,10 @@ rules:
   - DOMAIN-SUFFIX,web.dev,默认代理
   - DOMAIN-SUFFIX,pages.dev,默认代理
   - DOMAIN-SUFFIX,echtcosplay.de,默认代理
+  - DOMAIN-SUFFIX,search.google.com,默认代理
+  - DOMAIN-SUFFIX,gstatic.com,默认代理
+  - DOMAIN-SUFFIX,ggpht.com,默认代理
+  - DOMAIN-SUFFIX,googleusercontent.com,默认代理
   - DOMAIN-SUFFIX,qq.com,DIRECT
   - DOMAIN-SUFFIX,163.com,DIRECT
   - DOMAIN-SUFFIX,126.com,DIRECT
@@ -113,7 +117,6 @@ rules:
   - DOMAIN-SUFFIX,google-analytics.com,REJECT
   - DOMAIN-SUFFIX,googlesyndication.com,REJECT
   - DOMAIN-SUFFIX,doubleclick.net,REJECT
-  - DOMAIN-SUFFIX,gstatic.com,REJECT
   - DOMAIN-SUFFIX,optimizationguide-pa.googleapis.com,REJECT
   - DOMAIN-SUFFIX,splunkcloud.com,REJECT
   - DOMAIN-SUFFIX,sentry.io,REJECT
