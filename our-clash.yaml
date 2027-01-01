@@ -68,6 +68,7 @@ rules:
   - DOMAIN-SUFFIX,ggpht.com,默认代理
   - DOMAIN-SUFFIX,googleusercontent.com,默认代理
   - DOMAIN-SUFFIX,nowpayments.io,默认代理
+  - DOMAIN-SUFFIX,trustprofile.com,默认代理
   - DOMAIN-SUFFIX,qq.com,DIRECT
   - DOMAIN-SUFFIX,163.com,DIRECT
   - DOMAIN-SUFFIX,126.com,DIRECT
